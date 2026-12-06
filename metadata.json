@@ -1,0 +1,6 @@
+{
+  "name": "Moonlit Vibes",
+  "description": "Atmospheric dark-first music streaming and discovery web application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
